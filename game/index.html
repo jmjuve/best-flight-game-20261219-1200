@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyhaven Ring Run — a tiny flight game</title>
+<meta name="description" content="Take off from Skyhaven field, thread ten glowing rings over the valley, and grease the landing. A complete original flight game in pure canvas, no network, no libraries.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720" aria-label="Skyhaven Ring Run game canvas"></canvas>
+  <div id="fallback" hidden>
+    <h1>Skyhaven Ring Run</h1>
+    <p>This game needs a desktop browser with canvas and JavaScript enabled.</p>
+  </div>
+  <noscript><p class="noscript">Skyhaven Ring Run needs JavaScript to fly.</p></noscript>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* Skyhaven Ring Run — page shell. The game itself is one canvas;
+   all art is drawn in code, so the page only frames it like a
+   cockpit window on a deep dusk-blue wall. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: radial-gradient(120% 120% at 50% 0%, #16324f 0%, #0a1a2c 55%, #050d18 100%);
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  overflow: hidden;
+}
+#stage {
+  position: fixed; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+canvas#sky {
+  display: block;
+  width: 100vw; height: 100vh;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none; -webkit-user-select: none;
+}
+#fallback, .noscript {
+  color: #eaf4ff; text-align: center; padding: 2rem;
+}
+#fallback h1 { letter-spacing: .12em; text-transform: uppercase; }
